@@ -4,7 +4,7 @@ beancount-reds-plugins>=0.3.0
 beancount-periodic>=0.2.1
 beancount-reds-plugins>=0.4.0
 beancount-periodic>=0.1.2
-smart-importer>=1.2
+smart-importer>=1.3
 fava-investor @ git+https://github.com/redstreet/fava_investor.git@f83db450ae3bd47d228c0fcc8b0db7b954f51d26
 #bean-price @ git+https://github.com/beancount/beanprice.git@ab9e0cc2f03029d5af59f5bfcea38f03e271fb3d
 https://codeload.github.com/beancount/beanprice/zip/ab9e0cc2f03029d5af59f5bfcea38f03e271fb3d
